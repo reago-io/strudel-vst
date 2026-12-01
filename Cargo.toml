@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = ["crates/engine", "crates/editor", "crates/sandbox", "crates/plugin", "xtask"]
+
+[workspace.package]
+edition = "2021"
+license = "AGPL-3.0-or-later"
+
+[workspace.dependencies]
+rquickjs = { version = "0.9", features = ["parallel", "rust-alloc"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+truce = { version = "7.0.1", default-features = false }
+truce-core = "7.0.1"
+truce-params = "7.0.1"
+truce-egui = "7.0.1"
+truce-standalone = { version = "7.0.1", features = ["gui"] }
+egui = "0.37"
+egui_code_editor = "0.2"
+hound = "3"
+crossbeam-queue = "0.3"

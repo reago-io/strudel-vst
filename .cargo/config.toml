@@ -1,0 +1,14 @@
+# Dev workflow entry points — the cargo analog of package.json "scripts".
+#
+#   cargo xtask <task>     runs scripts/<task>.sh (build-vst3, install-vst3,
+#                          bundle-js, test, sandbox, dev, release)
+#   cargo test-golden      pure-cargo aliases for the test matrix
+#
+# Note: this cargo (1.100) no longer executes "!"-prefixed aliases as shell,
+# so shell workflows go through the xtask crate instead of raw aliases.
+
+[alias]
+xtask       = "run --package xtask --"
+test-golden = "test -p strudel-engine --test golden"
+test-engine = "test -p strudel-engine"
+test-plugin = "test -p strudel-plugin"

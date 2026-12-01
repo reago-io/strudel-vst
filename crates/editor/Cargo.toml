@@ -1,0 +1,15 @@
+[package]
+name = "strudel-editor"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "egui code editor with mini-notation highlighting + piano roll (shared by sandbox and plugin)"
+
+[dependencies]
+egui.workspace = true
+egui_code_editor.workspace = true
+strudel-engine = { path = "../engine" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-app-kit = { version = "0.3.2", default-features = false, features = ["NSPasteboard", "objc2-core-foundation"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSString"] }

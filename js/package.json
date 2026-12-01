@@ -1,0 +1,26 @@
+{
+  "name": "js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@kabelsalat/web": "0.3.3",
+    "@strudel/core": "1.2.6",
+    "@strudel/mini": "1.2.6",
+    "@strudel/tonal": "1.2.6",
+    "@strudel/xen": "1.2.0",
+    "esbuild": "^0.28.2"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.0",
+    "escodegen": "^2.1.0",
+    "estree-walker": "^3.0.3"
+  }
+}

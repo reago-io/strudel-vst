@@ -1,0 +1,32 @@
+# truce plugin project configuration for strudel-inst
+
+[vendor]
+name = "StrudelInst"
+id = "com.strudelinst"
+url = "https://strudel.cc"
+au_manufacturer = "StIn"
+
+[[plugin]]
+name = "Strudel Sandbox"
+bundle_id = "sandbox"
+crate = "strudel-sandbox"
+category = "instrument"
+description = "Live-coding Strudel patterns in a standalone sandbox: egui editor, sample-based synth, piano roll, and live ground-truth diff vs Node."
+fourcc = "StSb"
+au3_subtype = "StSb"
+au_tag = "Synthesizer"
+vst3_subcategory = "Instrument|Synth"
+au3_name = "Strudel Sandbox (AUv3)"
+
+[[plugin]]
+name = "Strudel"
+bundle_id = "strudel"
+crate = "strudel-plugin"
+category = "instrument"
+midi_output = true
+description = "Live-code Strudel patterns; emits MIDI to any instrument track. Rust + embedded QuickJS Strudel engine."
+fourcc = "Strd"
+au3_subtype = "Strd"
+au_tag = "MIDI"
+vst3_subcategory = "Synth"
+au3_name = "Strudel (AUv3)"

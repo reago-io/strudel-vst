@@ -1,0 +1,32 @@
+[package]
+name = "strudel-sandbox"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+description = "Standalone sandbox app: Strudel editor + sampler + piano roll + live ground-truth panel"
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[[bin]]
+name = "strudel-sandbox"
+path = "src/main.rs"
+required-features = ["standalone"]
+
+[features]
+default = ["standalone"]
+standalone = ["dep:truce-standalone"]
+
+[dependencies]
+strudel-engine = { path = "../engine" }
+strudel-editor = { path = "../editor" }
+truce.workspace = true
+truce-core.workspace = true
+truce-params.workspace = true
+truce-egui.workspace = true
+truce-standalone = { workspace = true, optional = true }
+egui.workspace = true
+hound.workspace = true
+crossbeam-queue.workspace = true
+serde.workspace = true
+serde_json.workspace = true
